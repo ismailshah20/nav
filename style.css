@@ -1,0 +1,56 @@
+body{
+    margin: 0%;
+    padding: 0%;
+   
+}
+header .container {
+  display: flex;
+  justify-content: space-between; /* logo left, nav right */
+  align-items: center;
+  margin-top: 10px;
+}
+
+#logo a {
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #b74b4b;
+  transition:0.3s ;
+
+}
+#logo :hover{
+    
+    font-size: 34px;
+}
+
+#nav {
+  display: flex;
+  gap: 20px;  /* links ke beech gap */
+ justify-content: end;
+ 
+}
+
+#nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-family: Poppins, sans-serif;
+  transition: 0.3s;
+}
+
+#nav a:hover{
+    border-bottom: 2px solid #b74b4b;
+    font-size: 20px;
+}
+#in{
+ margin-left:500px;
+ transition: none !important; 
+}
+#btn{
+  border-radius: 20px;
+  transition: 0.3;
+}
+#btn:hover{
+background-color: #b74b4b;
+font-size: 20px;
+}
